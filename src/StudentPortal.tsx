@@ -4,7 +4,7 @@ import { BookOpen, CheckCircle2, Clock3, FileUp, Award, ClipboardList, RefreshCw
 import { downloadCalendar } from "./lib/calendar";
 
 type Enrollment={id:string;track_id:string;status:string;payment_status:string;track?:{code:string;title_ar:string;title_en:string}};
-type Lesson={id:string;title_ar:string;title_en:string;sort_order:number;chapter_id:string;chapter?:{title_ar:string;title_en:string;track_id:string};done?:boolean;attachments?:any[];objectives_ar?:string;objectives_en?:string;body_ar?:string;body_en?:string;tools_ar?:string;tools_en?:string;procedure_ar?:string;procedure_en?:string;safety_ar?:string;safety_en?:string;common_errors_ar?:string;common_errors_en?:string;review_ar?:string;review_en?:string;references_text_ar?:string;references_text_en?:string};
+type Lesson={id:string;title_ar:string;title_en:string;sort_order:number;chapter_id:string;chapter?:{title_ar:string;title_en:string;track_id:string};done?:boolean;attachments?:any[];objectives_ar?:string;objectives_en?:string;body_ar?:string;body_en?:string;tools_ar?:string;tools_en?:string;procedure_ar?:string;procedure_en?:string;safety_ar?:string;safety_en?:string;common_errors_ar?:string;common_errors_en?:string;review_ar?:string;review_en?:string;references_text_ar?:string;references_text_en?:string;visuals?:any[]};
 type Exam={id:string;title_ar:string;title_en:string;track_id:string;pass_mark:number;time_limit_minutes:number|null};
 type Question={question_id:string;prompt_ar:string;prompt_en:string;options:Record<string,string>|string[];sort_order:number};
 type Assignment={id:string;title_ar:string;title_en:string;instructions_ar:string|null;instructions_en:string|null;track_id:string;due_at:string|null};

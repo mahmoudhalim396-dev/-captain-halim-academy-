@@ -32,7 +32,7 @@ export default function AdminConsole({lang}:{lang:"ar"|"en"}){
  }catch(e){setMessage(e instanceof Error?e.message:"Could not load admin data");}}
  useEffect(()=>{load()},[]);
  async function run(id:string,fn:()=>any):Promise<boolean>{setBusy(id);setMessage("");try{const result=await fn();if(result?.error)throw result.error;setMessage(ar?"تم الحفظ بنجاح.":"Saved successfully.");await load();return true}catch(e){setMessage(e instanceof Error?e.message:"Operation failed");return false}finally{setBusy("")}}
- async function review(id:string,status:"approved"|"rejected"){if(!supabase)return;await run(id,async()=>{const {data:u}=await supabase.auth.getUser();return supabase.from("enrollments").update({status,reviewed_by:u.user?.id,reviewed_at:new Date().toISOString()}).eq("id",id)})}
+ async function review(id:string,status:"approved"|"rejected"){const client=supabase;if(!client)return;await run(id,async()=>{const {data:u}=await client.auth.getUser();return client.from("enrollments").update({status,reviewed_by:u.user?.id,reviewed_at:new Date().toISOString()}).eq("id",id)})}
  async function reviewExtra(id:string,status:"approved"|"rejected"){if(!supabase)return;await run(id,()=>supabase!.rpc("review_additional_track",{request_id:id,decision:status}))}
  async function payment(id:string,value:string){if(!supabase)return;await run(id,()=>supabase!.from("enrollments").update({payment_status:value}).eq("id",id))}
  async function saveTrack(t:Track){if(!supabase)return;await run(t.id,()=>supabase!.from("learning_tracks").update({price:t.price,is_published:t.is_published}).eq("id",t.id))}
