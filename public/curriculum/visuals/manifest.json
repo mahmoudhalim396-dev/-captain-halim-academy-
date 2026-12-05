@@ -1,0 +1,218 @@
+[
+  {
+    "stage": "foundation",
+    "chapter": 1,
+    "title_ar": "مهنة الحلاقة وأخلاقيات العمل",
+    "title_en": "Barbering Profession & Ethics",
+    "summary_ar": "مسؤولية الحلاق، خصوصية العميل، آداب التعامل، رحلة العميل، الانضباط المهني وحدود الخدمة.",
+    "image": "01.svg"
+  },
+  {
+    "stage": "foundation",
+    "chapter": 2,
+    "title_ar": "أدوات الحلاق واختيارها وصيانتها",
+    "title_en": "Barber Tools, Selection & Maintenance",
+    "summary_ar": "التعرف على أدوات القص والتحديد والأمشاط والفرش، فحصها وتنظيفها وصيانتها وتخزينها.",
+    "image": "02.svg"
+  },
+  {
+    "stage": "foundation",
+    "chapter": 3,
+    "title_ar": "أساسيات الشعر وفروة الرأس",
+    "title_en": "Hair & Scalp Fundamentals",
+    "summary_ar": "أجزاء الشعرة، الكثافة والسمك والملمس وأنماط التجعد واتجاهات النمو والدوامات ومؤشرات إيقاف الخدمة.",
+    "image": "03.svg"
+  },
+  {
+    "stage": "foundation",
+    "chapter": 4,
+    "title_ar": "استشارة العميل وشكل الرأس والوجه",
+    "title_en": "Client Consultation & Face/Head Shapes",
+    "summary_ar": "جمع المتطلبات وتحليل شكل الرأس والوجه وخطوط الشعر وتحويل رغبة العميل إلى خطة قص واقعية.",
+    "image": "04.svg"
+  },
+  {
+    "stage": "foundation",
+    "chapter": 5,
+    "title_ar": "مسك المقص والمشط وتقسيم الشعر",
+    "title_en": "Scissor, Comb Grip & Sectioning",
+    "summary_ar": "وضعية الجسم ومسكة المقص والتحكم بالمشط وتقسيم الرأس وخطوط الإرشاد والشد المناسب.",
+    "image": "05.svg"
+  },
+  {
+    "stage": "foundation",
+    "chapter": 6,
+    "title_ar": "ماكينة القص والقصات الرجالية الأساسية",
+    "title_en": "Clippers & Basic Men’s Haircuts",
+    "summary_ar": "درجات الأمشاط الواقية واتجاهات حركة الماكينة والتحكم في الطول وتنفيذ قصة أساسية متناسقة.",
+    "image": "06.svg"
+  },
+  {
+    "stage": "foundation",
+    "chapter": 7,
+    "title_ar": "التشطيب والحلاقة الأساسية واللحية وخدمة العميل",
+    "title_en": "Finishing, Basic Shaving & Beard Service",
+    "summary_ar": "تشطيب القصة وتحديد الرقبة والسوالف وتهذيب اللحية ومراجعة النتيجة وتسليم العميل بأمان.",
+    "image": "07.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 1,
+    "title_ar": "هندسة الرأس ومناطق القص وخطوط الوزن",
+    "title_en": "Head Mapping & Weight Lines",
+    "summary_ar": "تحليل مناطق الرأس والبروزات وخطوط الوزن وتوزيع الكتل والتخطيط للقصة قبل التنفيذ.",
+    "image": "08.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 2,
+    "title_ar": "مبادئ التدرج Fade وفهم الدمج",
+    "title_en": "Fade Principles & Blending",
+    "summary_ar": "بناء التدرج وفهم الظل وخطوط الانتقال وإزالة الخطوط تدريجيًا وفحص النتيجة.",
+    "image": "09.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 3,
+    "title_ar": "التدرج المنخفض والمتوسط والعالي",
+    "title_en": "Low, Mid & High Fade",
+    "summary_ar": "الفروق الفنية بين Low Fade وMid Fade وHigh Fade واختيار الارتفاع المناسب وتنفيذ الأنواع الثلاثة.",
+    "image": "10.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 4,
+    "title_ar": "Taper والقصات الكلاسيكية",
+    "title_en": "Taper & Classic Haircuts",
+    "summary_ar": "بناء Taper حول الصدغ والرقبة والتمييز بينه وبين Fade ودمجه مع القصات الكلاسيكية.",
+    "image": "11.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 5,
+    "title_ar": "الدمج بالمقص فوق المشط",
+    "title_en": "Scissor-over-Comb Blending",
+    "summary_ar": "التحكم في زاوية المشط والمقص وإزالة الوزن الزائد وتحقيق انتقال ناعم ومتوازن.",
+    "image": "12.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 6,
+    "title_ar": "الدمج بالماكينة فوق المشط",
+    "title_en": "Clipper-over-Comb Blending",
+    "summary_ar": "اختيار طول الشفرة وزاوية المشط والتحكم في البروز وبناء انتقال نظيف بالماكينة.",
+    "image": "13.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 7,
+    "title_ar": "الملمس والطبقات والقص بالمقص",
+    "title_en": "Texture, Layers & Scissor Cutting",
+    "summary_ar": "الطبقات والتخفيف والتقطيع واتجاه سقوط الشعر والتحكم في الحجم والكتلة.",
+    "image": "14.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 8,
+    "title_ar": "الشعر المجعد والمموج والكثيف",
+    "title_en": "Curly, Wavy & Dense Hair",
+    "summary_ar": "تحليل الانكماش واتجاه الخصلة والكثافة والتشابك واختيار طريقة قص تحافظ على طبيعة الشعر.",
+    "image": "15.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 9,
+    "title_ar": "تصميم اللحية والشارب وتناسق الوجه",
+    "title_en": "Beard & Moustache Design",
+    "summary_ar": "تحليل نمو اللحية وتصميم الخد والرقبة والشارب وتنسيق الحدود مع ملامح العميل.",
+    "image": "16.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 10,
+    "title_ar": "أساسيات علم اللون وصبغات الشعر واللحية",
+    "title_en": "Color Theory & Hair/Beard Dye",
+    "summary_ar": "عجلة الألوان ومستويات اللون وقراءة ملصقات الصبغات واختبارات الحساسية وتطبيق تعليمات الشركة.",
+    "image": "17.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 11,
+    "title_ar": "التفتيح والتونر وتصحيح اللون بأمان",
+    "title_en": "Lightening, Toner & Safe Correction",
+    "summary_ar": "الخلفية اللونية ومفهوم التفتيح والتونر واختبار الخصلة ومخاطر التداخل الكيميائي وحدود الخدمة.",
+    "image": "18.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 12,
+    "title_ar": "العناية بالشعر وفروة الرأس والخدمات التجميلية",
+    "title_en": "Hair Care & Cosmetic Services",
+    "summary_ar": "اختيار منتجات العناية وقراءة الملصقات وحدود الادعاءات التجميلية والتعامل مع التهيج.",
+    "image": "19.svg"
+  },
+  {
+    "stage": "professional",
+    "chapter": 13,
+    "title_ar": "الجودة الفنية والتصوير المهني والحالات الصعبة",
+    "title_en": "Technical Quality & Professional Portfolio",
+    "summary_ar": "قائمة فحص الجودة وإدارة التوقعات وتصحيح الأخطاء وتوثيق الأعمال بموافقة العميل وحماية الخصوصية.",
+    "image": "20.svg"
+  },
+  {
+    "stage": "management",
+    "chapter": 1,
+    "title_ar": "تأسيس نموذج العمل والهوية التجارية",
+    "title_en": "Business Model & Brand Identity",
+    "summary_ar": "نموذج الإيرادات وشرائح العملاء وقائمة الخدمات والتسعير والهوية والوعد التجاري وتحليل السوق.",
+    "image": "21.svg"
+  },
+  {
+    "stage": "management",
+    "chapter": 2,
+    "title_ar": "الحسابات والإيرادات والمصروفات والربحية",
+    "title_en": "Accounting, Revenue & Profitability",
+    "summary_ar": "تسجيل اليومية والتمييز بين الإيراد والتحصيل والربح والتدفق النقدي والتكلفة ونقطة التعادل.",
+    "image": "22.svg"
+  },
+  {
+    "stage": "management",
+    "chapter": 3,
+    "title_ar": "إدارة المخزون والمشتريات والتالف",
+    "title_en": "Inventory, Purchasing & Waste",
+    "summary_ar": "بطاقات الأصناف وحدود إعادة الطلب والاستلام والصرف والجرد والصلاحية والموردين والفقد.",
+    "image": "23.svg"
+  },
+  {
+    "stage": "management",
+    "chapter": 4,
+    "title_ar": "تجربة العميل والحجوزات والاحتفاظ بالعملاء",
+    "title_en": "Customer Experience & Booking",
+    "summary_ar": "إدارة المواعيد والانتظار وملفات العملاء والشكاوى وسياسات الإلغاء وإعادة الحجز وحماية البيانات.",
+    "image": "24.svg"
+  },
+  {
+    "stage": "management",
+    "chapter": 5,
+    "title_ar": "التسويق والمبيعات والمحتوى الرقمي",
+    "title_en": "Marketing, Sales & Digital Content",
+    "summary_ar": "بناء العرض التسويقي وتقويم المحتوى وقياس التحويل وتكلفة اكتساب العميل ونتائج الحملات.",
+    "image": "25.svg"
+  },
+  {
+    "stage": "management",
+    "chapter": 6,
+    "title_ar": "إدارة الفريق والتوظيف والرواتب والحوافز",
+    "title_en": "Team, Hiring & Incentives",
+    "summary_ar": "الوصف الوظيفي والتوظيف والتدريب والورديات والحضور والرواتب والعمولات وتقييم الأداء.",
+    "image": "26.svg"
+  },
+  {
+    "stage": "management",
+    "chapter": 7,
+    "title_ar": "التشغيل اليومي والحوكمة ومؤشرات الأداء والتوسع",
+    "title_en": "Daily Operations, KPIs & Growth",
+    "summary_ar": "قوائم الفتح والإغلاق وجودة الخدمة والسلامة والصلاحيات ومؤشرات الأداء وخطط التحسين والتوسع.",
+    "image": "27.svg"
+  }
+]
